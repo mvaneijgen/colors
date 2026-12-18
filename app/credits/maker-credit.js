@@ -11,7 +11,7 @@ if (typeof window !== 'undefined' && !customElements.get('maker-credit')) {
           button { padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
           :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
           picture { flex: none; aspect-ratio: 1; overflow: hidden; border-radius: 50%; }
-          picture img { display: block; width: 100%; height: auto; transform: scale(2); transform-origin: 40% top; }
+          picture img { display: block; width: 100%; height: auto; }
           .byline {
             display: inline-flex; align-items: center; gap: 4px; min-height: 36px;
             font: 400 13px/1.3 system-ui, sans-serif; white-space: nowrap;
