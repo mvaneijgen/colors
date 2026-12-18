@@ -37,7 +37,7 @@ useHead({ title: 'About' })
       for six custom properties. Your browser saves your palette on this device.
     </p>
     <footer>
-      Version 2.4 · Made by <a href="https://mvaneijgen.nl/">Mitchel van Eijgen</a>.
+      Version 2.5 · Made by <a href="https://mvaneijgen.nl/">Mitchel van Eijgen</a>.
       <a href="https://github.com/mvaneijgen/colors">View the source on GitHub</a>.
     </footer>
   </article>
