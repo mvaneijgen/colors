@@ -1,22 +1,38 @@
-# 4096colors
+# 4096 Colors
 
-> Nuxt.js project
+[![Launch 4096 Colors](https://img.shields.io/badge/Launch-4096%20Colors-00bbaa?style=for-the-badge)](https://mvaneijgen.nl/colors/)
 
-## Build Setup
+Browse every color you can write with three hex digits. Pick a few favorites, lock them in place, and generate the rest of a six-color palette.
 
-```bash
-# install dependencies
-$ yarn install # Or yarn install
+![4096 Colors showing a six-color palette with teal and coral locked](public/colors.jpg)
 
-# serve with hot reload at localhost:3000
-$ yarn run dev
+## Find a color
 
-# build for production and launch server
-$ yarn run build
-$ yarn start
+Start with 1,024 colors or choose **All 4096 colors** for the full grid. Click a square to copy its hex code. You can also move with the arrow keys and press **Enter** to copy.
 
-# generate static project
-$ yarn run generate
+CSS repeats each digit, so `#0ba` and `#00bbaa` give you the same teal. With 16 choices per digit, there are 16 × 16 × 16 possible colors.
+
+## Make a palette
+
+1. Open **Palette**. Choose **Pick** under a swatch to select a color from the grid or enter a code like `#0ba`. This locks the swatch.
+2. Click a padlock to keep or release a color. Choose a color scheme, then click **Generate** or press **Space** to change the unlocked swatches.
+3. Click a hex code to copy one color, or choose **Copy CSS** to copy all six as custom properties named `--color-1` through `--color-6`.
+
+Your browser saves the palette, locks, and color scheme on this device.
+
+## Run locally
+
+The app uses Nuxt 4, Vue 3, GSAP, and Sass. Use Node.js 24 LTS (24.15 or newer).
+
+```sh
+npm ci
+npm run dev
 ```
 
-For detailed explanation on how things work, checkout the [Nuxt.js docs](https://github.com/nuxt/nuxt.js).
+Open [4096 Colors on localhost](http://localhost:3000/). Run `npm test` to check the grids and palette generator, and `npm run lint` to check the source.
+
+## Deploy
+
+Set the repository’s **Settings → Pages → Source** to **GitHub Actions**. The Pages workflow runs the checks, builds the static site, and publishes `.output/public/` on pushes to `master`. You can also run **Deploy 4096 Colors** from the Actions tab.
+
+Run `npm run build:pages` to build for [mvaneijgen.nl/colors/](https://mvaneijgen.nl/colors/). For a site hosted at the domain root, run `npm run generate`.

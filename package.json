@@ -1,31 +1,41 @@
 {
-  "name": "project",
-  "version": "1.0.0",
-  "description": "Starter template",
-  "author": "Mitchel van Eijgen",
+  "name": "4096-colors",
+  "version": "2.0.0",
   "private": true,
+  "description": "Browse all 4,096 three-digit hex colors and build a six-color CSS palette.",
+  "author": "Mitchel van Eijgen",
+  "type": "module",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  },
   "scripts": {
-    "dev": "nuxt",
+    "dev": "nuxt dev",
     "build": "nuxt build",
-    "build:gh-pages": "DEPLOY_ENV=GH_PAGES nuxt build",
-    "generate:gh-pages": "DEPLOY_ENV=GH_PAGES nuxt generate",
-    "start": "nuxt start",
+    "build:gh-pages": "NUXT_APP_BASE_URL=/colors/ nuxt build",
     "generate": "nuxt generate",
-    "lint": "eslint --ext .js,.vue --ignore-path .gitignore .",
-    "precommit": "npm run lint"
+    "build:pages": "NUXT_APP_BASE_URL=/colors/ nuxt generate",
+    "generate:gh-pages": "npm run build:pages",
+    "preview": "nuxt preview",
+    "start": "node .output/server/index.mjs",
+    "lint": "eslint .",
+    "test": "node --test",
+    "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "gsap": "^3.2.6",
-    "nuxt": "^2.0.0",
-    "scrollmagic": "^2.0.7"
+    "@fontsource-variable/raleway": "^5.3.1",
+    "@lucide/vue": "^1.94.0",
+    "gsap": "^3.15.1",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.45",
+    "vue-router": "^5.7.5"
   },
   "devDependencies": {
-    "babel-eslint": "^10.1.0",
-    "eslint": "^6.8.0",
-    "eslint-friendly-formatter": "^4.0.1",
-    "eslint-loader": "^3.0.4",
-    "eslint-plugin-vue": "^6.2.2",
-    "node-sass": "^4.9.0",
-    "sass-loader": "^8.0.2"
+    "@nuxt/eslint": "^1.17.0",
+    "eslint": "^10.17.0",
+    "sass-embedded": "^1.108.0"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": { "tar": "^8.1.9" },
+    "readdir-glob": { "minimatch": "^11.0.18" }
   }
 }

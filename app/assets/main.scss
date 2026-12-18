@@ -1,0 +1,70 @@
+:root {
+  --teal: #0ba;
+  --link: #007f74;
+  --line: #dedfe0;
+  --muted: #555b5d;
+  --sidebar: 280px;
+  --gutter: 28px;
+  color: #141618;
+  background: white;
+  font: 16px/1.5 'Raleway Variable', sans-serif;
+  font-variant-numeric: lining-nums;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, p { margin: 0; }
+button, input, select, textarea {
+  color: inherit;
+  font: inherit;
+}
+button, select { cursor: pointer; }
+button {
+  background: none;
+  padding: 0;
+  border: none;
+  line-height: 1.2;
+}
+button:disabled, select:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+a {
+  color: var(--link);
+  text-underline-offset: 0.2em;
+}
+a:hover { color: #00564f; }
+svg { flex-shrink: 0; vertical-align: middle; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: -3px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (min-width: 961px) {
+  main { margin-left: var(--sidebar); }
+}
+
+@media (max-width: 960px) {
+  .workspace {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}
