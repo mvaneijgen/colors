@@ -1,6 +1,6 @@
 {
   "name": "4096-colors",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "description": "Browse all 4,096 three-digit hex colors and build a six-color CSS palette.",
   "author": "Mitchel van Eijgen",
@@ -11,9 +11,9 @@
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",
-    "build:gh-pages": "NUXT_APP_BASE_URL=/colors/ nuxt build",
+    "build:gh-pages": "nuxt build",
     "generate": "nuxt generate",
-    "build:pages": "NUXT_APP_BASE_URL=/colors/ nuxt generate",
+    "build:pages": "nuxt generate",
     "generate:gh-pages": "npm run build:pages",
     "preview": "nuxt preview",
     "start": "node .output/server/index.mjs",

@@ -1,7 +1,7 @@
 <script setup>
 const route = useRoute()
 const { app } = useRuntimeConfig()
-const site = 'https://mvaneijgen.nl/colors/'
+const site = 'https://colors.mvaneijgen.nl/'
 const canonical = computed(() => site + (route.name === 'index' ? '' : route.name + '/'))
 
 useSavedPalette()

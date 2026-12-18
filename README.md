@@ -1,6 +1,6 @@
 # 4096 Colors
 
-[![Launch 4096 Colors](https://img.shields.io/badge/Launch-4096%20Colors-00bbaa?style=for-the-badge)](https://mvaneijgen.nl/colors/)
+[![Launch 4096 Colors](https://img.shields.io/badge/Launch-4096%20Colors-00bbaa?style=for-the-badge)](https://colors.mvaneijgen.nl/)
 
 Browse every color you can write with three hex digits. Pick a few favorites, lock them in place, and generate the rest of a six-color palette.
 
@@ -35,4 +35,4 @@ Open [4096 Colors on localhost](http://localhost:3000/). Run `npm test` to check
 
 Set the repository’s **Settings → Pages → Source** to **GitHub Actions**. The Pages workflow runs the checks, builds the static site, and publishes `.output/public/` on pushes to `master`. You can also run **Deploy 4096 Colors** from the Actions tab.
 
-Run `npm run build:pages` to build for [mvaneijgen.nl/colors/](https://mvaneijgen.nl/colors/). For a site hosted at the domain root, run `npm run generate`.
+Run `npm run build:pages` to build for [colors.mvaneijgen.nl](https://colors.mvaneijgen.nl/). Set the Pages custom domain to `colors.mvaneijgen.nl` and point the `colors` CNAME to `mvaneijgen.github.io`.
