@@ -1,0 +1,21 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://colors.mvaneijgen.nl/#app",
+  "name": "4096 Colors",
+  "url": "https://colors.mvaneijgen.nl/",
+  "description": "Browse short CSS hex colors and build a six-color palette.",
+  "image": "https://colors.mvaneijgen.nl/share.jpg",
+  "inLanguage": "en",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Any",
+  "author": {
+    "@type": "Person",
+    "name": "Mitchel van Eijgen",
+    "url": "https://mvaneijgen.nl/"
+  },
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://mvaneijgen.nl/work/"
+  }
+}
