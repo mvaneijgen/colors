@@ -1,5 +1,8 @@
 <script setup>
-useHead({ title: 'About' })
+definePageMeta({
+  title: 'How three-digit hex colors work · 4096 Colors',
+  description: 'Learn why CSS has 4,096 shorthand hex colors, how to read the color grid and how to build a palette with your favorite shades.',
+})
 </script>
 
 <template>
@@ -37,7 +40,7 @@ useHead({ title: 'About' })
       for six custom properties. Your browser saves your palette on this device.
     </p>
     <footer>
-      Version 2.5 · Made by <a href="https://mvaneijgen.nl/">Mitchel van Eijgen</a>.
+      Version 2.6 · Made by <a href="https://mvaneijgen.nl/">Mitchel van Eijgen</a>.
       <a href="https://github.com/mvaneijgen/colors">View the source on GitHub</a>.
     </footer>
   </article>

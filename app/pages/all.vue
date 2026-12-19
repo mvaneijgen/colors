@@ -1,6 +1,9 @@
 <script setup>
-definePageMeta({ count: 4096 })
-useHead({ title: 'All 4096 colors' })
+definePageMeta({
+  count: 4096,
+  title: 'All 4,096 three-digit hex colors · 4096 Colors',
+  description: 'Browse every three-digit CSS hex color in one grid. Click to copy a code or use the arrow keys to compare nearby shades.',
+})
 </script>
 
 <template>

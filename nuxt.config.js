@@ -1,6 +1,8 @@
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
   devtools: { enabled: false },
+  // Keep the social tags ahead of large inline styles for link preview bots.
+  features: { inlineStyles: false },
   experimental: {
     payloadExtraction: 'client',
     // All six picker links open the same grid with a different slot selected.

@@ -3,10 +3,13 @@ const route = useRoute()
 const { app } = useRuntimeConfig()
 const site = 'https://colors.mvaneijgen.nl/'
 const canonical = computed(() => site + (route.name === 'index' ? '' : route.name + '/'))
+const image = site + 'share.jpg'
+const imageAlt = '4096 Colors over a grid of rainbow hex swatches'
+const title = computed(() => route.meta.title || '4096 Colors')
+const description = computed(() => route.meta.description)
 
 useSavedPalette()
 useHead({
-  titleTemplate: title => title ? `${title} · 4096 Colors` : '4096 Colors',
   link: [
     { rel: 'icon', href: app.baseURL + 'favicon.png', type: 'image/png' },
     { rel: 'apple-touch-icon', href: app.baseURL + 'apple-touch-icon.png' },
@@ -14,13 +17,27 @@ useHead({
   ],
 })
 useSeoMeta({
-  description: 'Browse 4,096 three-digit hex colors. Pick and lock your favorites, generate a six-color palette, and copy it as CSS.',
-  ogTitle: '4096 Colors',
+  title,
+  description,
+  author: 'Mitchel van Eijgen',
+  robots: 'max-image-preview:large',
+  ogSiteName: '4096 Colors',
+  ogLocale: 'en_GB',
+  ogTitle: title,
+  ogDescription: description,
   ogType: 'website',
   ogUrl: canonical,
-  ogImage: site + 'colors.jpg',
-  ogImageAlt: 'The six-swatch palette builder in 4096 Colors',
+  ogImage: image,
+  ogImageType: 'image/jpeg',
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
+  ogImageAlt: imageAlt,
   twitterCard: 'summary_large_image',
+  twitterCreator: '@mvaneijgen',
+  twitterTitle: title,
+  twitterDescription: description,
+  twitterImage: image,
+  twitterImageAlt: imageAlt,
 })
 </script>
 

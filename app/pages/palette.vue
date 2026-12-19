@@ -1,7 +1,10 @@
 <script setup>
 import { Copy, Lock, LockOpen, Pipette } from '@lucide/vue'
 
-useHead({ title: 'Palette builder' })
+definePageMeta({
+  title: 'Six-color CSS palette generator · 4096 Colors',
+  description: 'Pick and lock your favorite colors, choose a color scheme and generate a six-color palette. Copy the colors as CSS custom properties.',
+})
 const { palette } = usePalette()
 const { copy } = useCopy()
 
